@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AmazonianTrail/AmazonianTrail.csproj" Id="0da41af5-4db7-445d-908d-321454aa4278" />
+  <Project Path="FruityClusters/FruityClusters.csproj" />
+  <Project Path="SlotsHelper/SlotsHelper.csproj" />
+</Solution>
