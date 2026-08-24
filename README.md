@@ -1,5 +1,7 @@
 # Slot Game Engine
 
+> Initial exploration into a slot game engine with Unity rendering.
+
 A modular C# slot game engine built for high-performance simulations and dual-target deployments (.NET 10 console and .NET Standard 2.1 / Unity-compatible libraries).
 
 ## Repository Structure
@@ -51,4 +53,4 @@ Each game project builds as a library under `netstandard2.1` by removing the con
 
 ## License
 
-Copyright (c) Manu Kashyap. All rights reserved.
+See [LICENSE](./LICENSE).
